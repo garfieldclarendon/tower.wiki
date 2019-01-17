@@ -17,3 +17,17 @@ Linked to What's Operating, a member bio will describe the operator in detail an
 
 * **Roster**
 What's Operating will pull trains from the roster. If a train is operating, there will be a flag set on that train. There will be more logic for the roster, some members might not like their trains showing if not operating so that should be taken into account.
+
+* **QR Code Scanner**
+Throughout the layout are areas of interest. It would be really engaging to have a QR scanner that would allow someone to read more information about various aspects.
+
+# Value Proposition for Members
+
+* **Engine Roster**
+Our digital command control system, known as DCC, that runs the trains allows for multiple people to run the same locomotive address from different cabs. To prevent issues where people are controlling the same locomotive accidentally, we record all the addresses in use in a book. Using the Engine Roster to do this instead would give us a way to replace this system and provide visitors an enhanced experience as it can be used above in other fun ways.
+
+* **Issue Reporting**
+We have a large layout with over 125 turnouts! It takes a small group of people to keep these maintained and in good working order. As our members run across issues, it would be great to record them so volunteers for each section of the layout could look at them and address them.
+
+* **Private Photo Albums**
+We often have photos that we'd like to share but don't want to post them to our website. It would be great to have a member who is logged in able to look at them.
