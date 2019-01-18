@@ -2,7 +2,7 @@ This document will detail the roadmap for the first iteration of this iOS applic
 
 # Value Proposition for Visitors
 
-Each year hundreds of visitors pass through our doors. We take great pleasure in sharing our interest with the community and anyone abroad. While our railroad layout is physical, we could benefit from enhancements that an app could provide.
+Each year hundreds of visitors pass through our doors. We take great pleasure in sharing our interest with the community and anyone who finds us. While our railroad layout is physical, we could benefit from enhancements that an app could provide.
 
 * **Scavenger Hunt**
 We have many small scenes that visitors can find. It would be a fun activity to try and locate all of these on the layout. This scavenger hunt should be updatable as we might change out scenes over time so it will be powered by an admin back-end.
