@@ -2,6 +2,12 @@
 
 * **Blue Tooth Low Energy Beacons** - As visitors move about the layout, the app would encounter beacons. These beacons can then begin an audio tour for the section. Visitors who are visually impaired could enjoy the experience even more by rich audio descriptions of the little world we created.
 
+* **Member Bios**
+Linked to What's Operating, a member bio will describe the operator in detail and include a photo of their choosing.
+
+* **QR Code Scanner**
+Throughout the layout are areas of interest. It would be really engaging to have a QR scanner that would allow someone to read more information about various aspects.
+
 * **Donate Button** - Visitors who lack cash can donate using PayPal or another similar payment platform.
 
 # Value Proposition for Members
