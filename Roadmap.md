@@ -12,14 +12,8 @@ Our layout is rather large and it can be difficult to see all the trains operati
 
 Users should be able to upload a photo of the given train to a gallery.
 
-* **Member Bios**
-Linked to What's Operating, a member bio will describe the operator in detail and include a photo of their choosing.
-
 * **Roster**
 What's Operating will pull trains from the roster. If a train is operating, there will be a flag set on that train. There will be more logic for the roster, some members might not like their trains showing if not operating so that should be taken into account.
-
-* **QR Code Scanner**
-Throughout the layout are areas of interest. It would be really engaging to have a QR scanner that would allow someone to read more information about various aspects.
 
 # Value Proposition for Members
 
